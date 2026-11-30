@@ -18,10 +18,10 @@
 
 - **가톨릭대학교 컴퓨터공학** | 재학 (2021.03 ~ )
 - **UMC 가톨릭대학교 11기** | Product Engineering - Web (2026.09 ~ )
-- **11th NE(O)RDINARY HACKATHON** | Pocus · 웹 프론트엔드·서버 연동 개발 (2026.11)
-- **MEDILUX × 잇타 × UMC 하프 해커톤** | MOTIF · 백엔드·자세 측정 로직 개발 (2026.11)
-- **하나 청년 금융인재 양성 프로젝트** | AI 교육 · Student Start Mode·FinMate 개발 (2026.04 ~ 2026.08)
-- **Tech4Good 해커톤** | My ETA · 서비스 개발·개발 조율 (2026.07)
+- **11th NE(O)RDINARY HACKATHON** | Pocus · 웹 프론트엔드 · 서버 연동 개발 (2026.11)
+- **MEDILUX × 잇타 × UMC 하프 해커톤** | MOTIF · 백엔드 · 자세 측정 로직 개발 (2026.11)
+- **하나 청년 금융인재 양성 프로젝트** | AI 교육 · Student Start Mode · FinMate 개발 (2026.04 ~ 2026.08)
+- **Tech4Good 해커톤** | My ETA · 서비스 개발 · 개발 조율 (2026.07)
 - **[Open Source](https://github.com/search?q=is%3Apr+author%3Asjh9714+is%3Amerged+-user%3Asjh9714+-user%3Ajsk4581+-org%3Agaga-studio+-org%3Atech4good-2026+-org%3Akio-vibe+-org%3Alikelion-cuk-backend-12th+-org%3ATeam-Back-likelion+-org%3AMeotSamPing+-org%3AUMC-CUK-11th+-org%3ANerdinary-Hackerton20261121-5Team+-org%3Ahackathon-1114+-org%3Aneordinary-11th+-repo%3Aawesome-dsh-plugin%2Fawesome-dsh-plugin+-repo%3A0xsline%2Fawesome-deepseek-harness+-repo%3ADominic789654%2Fawesome-deepseek-harness+-repo%3AZhiyuan-Fan%2FAwesome-DeepSeek-Harness-Plugins+-repo%3Aimsai-sh%2Fawesome-deepseek-harness-plugins+-repo%3Abruc3van%2Fawesome-dsh-plugin-pro+-repo%3Abeancookie%2Fawesome-dsh-plugin+-repo%3Ajustlearner010%2Fdsh-plugin-market+-repo%3Akaranb192%2Fawesome-claude-skills+-repo%3Ahashgraph-online%2Fawesome-ai-plugins+-repo%3Adavepoon%2Fbuildwithclaude+-repo%3Aup-for-grabs%2Fup-for-grabs.net+-repo%3AElectricitysheep%2Fdsh-handbook+-repo%3Asandbaseai%2Fdeepseek-harness-handbook+-repo%3Aecogetaway%2Foss-ai-contribution-policy&type=pullrequests)** | 외부 오픈소스 프로젝트에 PR 90+건 머지 (2026.05 ~ )
 - **멋쟁이사자처럼 대학 12기** | [Memory of Year](https://github.com/sjh9714/memory_of_year) · 백엔드 개발 (2024.03 ~ 2024.12)
 - **GGUM 해커톤** | [BorrowMe](https://github.com/sjh9714/borrow_me) · 백엔드 개발 (2024.10)
@@ -36,7 +36,7 @@
 > **Role** 화면 설계 · 웹앱 · API
 
 - 팀의 97명 설문과 108명 화면 조사를 바탕으로 또래 비교 → 금융 패턴 확인 → 오늘의 작은 미션으로 이어지는 홈 흐름을 설계하고 모바일 웹앱으로 구현
-- 인증, 금융 원장, 또래 비교, 미션·포인트 API를 만들고 합성 금융 데이터 2,000명 · 887,002행을 적재
+- 인증, 금융 원장, 또래 비교, 미션 · 포인트 API를 만들고 합성 금융 데이터 2,000명 · 887,002행을 적재
 - 같은 프로그램 예선에서는 유학생 금융 온보딩 [Student Start Mode](https://github.com/sjh9714/Student_Start_Mode_demo)로 본선 합격
 
 <br/>
@@ -44,10 +44,10 @@
 ### 2. [My ETA](https://github.com/tech4good-2026/eta) | 외부 API 어댑터 · 개인화 ETA · 경로 재계산
 > 교통약자를 위한 배리어프리 길찾기 · 하나금융그룹 x SK텔레콤 Tech4Good 해커톤 · 7인 · 2026.07 ~ 2026.08
 >
-> **Role** 백엔드 · 외부 API · 요청·응답 조율
+> **Role** 백엔드 · 외부 API · 요청 · 응답 조율
 
-- Kakao 장소 검색, TMAP 경로, 서울 버스·지하철·엘리베이터 데이터를 어댑터로 묶어 지도 화면과 서버를 연결
-- 이동 유형·보조기구·보행속도를 반영한 개인화 ETA를 계산하고, 경로를 벗어나면 현재 위치에서 경로와 ETA를 다시 계산
+- Kakao 장소 검색, TMAP 경로, 서울 버스 · 지하철 · 엘리베이터 데이터를 어댑터로 묶어 지도 화면과 서버를 연결
+- 이동 유형 · 보조기구 · 보행속도를 반영한 개인화 ETA를 계산하고, 경로를 벗어나면 현재 위치에서 경로와 ETA를 다시 계산
 
 <br/>
 
@@ -57,7 +57,7 @@
 > **Role** 웹 프론트엔드 · 카메라 집중 판정 · 서버 연동
 
 - MediaPipe로 브라우저에서 얼굴과 자세를 추적해 집중과 자리비움을 기기에서 판정하고, 영상 대신 상태만 서버로 전송
-- 방 만들기부터 조립·결과까지 세션 API를 연결하고, 제출 직전 끊긴 배포를 복구해 운영 서버에서 전체 흐름을 확인
+- 방 만들기부터 조립 · 결과까지 세션 API를 연결하고, 제출 직전 끊긴 배포를 복구해 운영 서버에서 전체 흐름을 확인
 
 <br/>
 
@@ -66,8 +66,8 @@
 >
 > **Role** 백엔드 · 자세 측정 로직 · 배포
 
-- 인바디·문진·카메라 측정을 묶어 확인할 부위와 보완 운동을 제안하는 API를 Spring Boot로 구성
-- 스쿼트 횟수·깊이·속도는 규칙으로 계산하고 AI는 수치 설명만 맡도록 분리. 공개 스쿼트 데이터셋 180회 중 180회를 맞게 셈
+- 인바디 · 문진 · 카메라 측정을 묶어 확인할 부위와 보완 운동을 제안하는 API를 Spring Boot로 구성
+- 스쿼트 횟수 · 깊이 · 속도는 규칙으로 계산하고 AI는 수치 설명만 맡도록 분리. 공개 스쿼트 데이터셋 180회 중 180회를 맞게 셈
 
 <br/>
 
@@ -85,16 +85,16 @@
 
 ## 💻 Backend Portfolio
 
-> 동시 예약과 실시간 전달에서 생기는 충돌·중복·누락 문제를 직접 구현하고 측정한 개인 프로젝트 · [상세 설계와 측정 기록](https://sjh9714.vercel.app)
+> 동시 예약과 실시간 전달에서 생기는 충돌 · 중복 · 누락 문제를 직접 구현하고 측정한 개인 프로젝트 · [상세 설계와 측정 기록](https://sjh9714.vercel.app)
 
 ### 1. 좌석 예약 시스템 | 대기열 · 동시 예약 · 실패 복구
 > 대기열 통과 → 좌석 임시 선점 → 결제 → 예매 확정으로 이어지는 좌석 예약 시스템
 >
 > **Role:** 설계 · 구현 · 측정 전체 · **기간:** 2026.02 ~ 2026.05 · **Stack:** Java 21 · Spring Boot 3.4 · PostgreSQL · Redis · Kafka · React
 
-- **동시 예약 제어**: 같은 좌석에 여러 요청이 들어와도 한 건만 예약되도록 비관적 락·낙관적 락·Redis 분산 락을 각각 구현하고 동일한 조건에서 비교
-- **동시성 검증**: 좌석 1개에 100건을 동시에 요청해 세 방식 모두 예약 1건·중복 판매 0건 확인
-- **중복 요청 방지**: 대기 순서를 실시간으로 전달하고 같은 예약·결제 요청은 한 번만 처리되도록 요청 식별값 적용
+- **동시 예약 제어**: 같은 좌석에 여러 요청이 들어와도 한 건만 예약되도록 비관적 락 · 낙관적 락 · Redis 분산 락을 각각 구현하고 동일한 조건에서 비교
+- **동시성 검증**: 좌석 1개에 100건을 동시에 요청해 세 방식 모두 예약 1건 · 중복 판매 0건 확인
+- **중복 요청 방지**: 대기 순서를 실시간으로 전달하고 같은 예약 · 결제 요청은 한 번만 처리되도록 요청 식별값 적용
 - **후속 처리 복구**: 예매 기록과 후속 이벤트를 함께 저장하고 전송 실패는 재시도, 반복 실패 작업은 격리 후 재처리하도록 구성
 
 🔗 https://github.com/sjh9714/concert-booking
@@ -107,7 +107,7 @@
 > **Role:** 설계 · 구현 · 측정 전체 · **기간:** 2026.02 ~ 2026.05 · **Stack:** Java 21 · Spring Boot 3.4 · PostgreSQL · Kafka · Redis · STOMP · React
 
 - **저장 후 전달**: 메시지가 데이터베이스에 저장된 뒤에만 화면으로 전달하고, 여러 서버에 접속한 사용자에게도 같은 메시지를 전파하도록 구성
-- **다중 서버 전달 검증**: 서버 2대·사용자 50명·메시지 100건 조건을 3회 반복해 예상 수신 4,900건 전부 도착, 누락·중복 0건 확인
+- **다중 서버 전달 검증**: 서버 2대 · 사용자 50명 · 메시지 100건 조건을 3회 반복해 예상 수신 4,900건 전부 도착, 누락 · 중복 0건 확인
 - **목록 조회 최적화**: 채팅방마다 필요한 정보를 따로 조회하던 구조를 한 번에 묶어, 채팅방 50개 기준 데이터베이스 쿼리 101회 → 3회로 축소
 - **재연결 보충**: 연결이 끊긴 동안의 메시지를 마지막 수신 ID 이후부터만 다시 가져오도록 구현
 
