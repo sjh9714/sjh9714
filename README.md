@@ -39,7 +39,7 @@
 > **Role** 화면 설계 · 웹앱 · 백엔드 API 단독
 
 - **온보딩 흐름 · 웹앱**: 팀의 97명 설문과 108명 화면 조사를 바탕으로 또래 비교 → 금융 패턴 확인 → 오늘의 미션으로 이어지는 모바일 웹앱 구현
-- **원장 API · 사전 집계**: [백엔드 API](https://github.com/gaga-studio/finmate-api)에서 인증 · 원장 · 미션 API를 구현하고, 2,000명 · 887,002행 원장을 매 요청 세던 또래 비교를 사전 집계로 바꿔 p50 32.5ms → 0.72ms
+- **원장 API · 사전 집계**: [백엔드 API](https://github.com/gaga-studio/finmate-api)에서 인증 · 원장 · 미션 API를 구현하고, 2,000명 · 432,000행 원장을 매 요청 세던 또래 비교를 사전 집계(1.67MB)로 바꿔 p50 68.3ms → 3.5ms
 - **예선 통과**: 같은 프로그램 예선에서 유학생 금융 온보딩 [Student Start Mode](https://github.com/sjh9714/Student_Start_Mode_demo)를 구현해 본선 합격
 
 <br/>
