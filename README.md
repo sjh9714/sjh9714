@@ -37,6 +37,8 @@
 > 🏆 하나금융그룹 × 금융감독원 청년 금융인재 **결선 진출**
 >
 > **Role** 화면 설계 · 웹앱 · 백엔드 API 단독
+>
+> **Repo** [Web App](https://github.com/gaga-studio/finmate-app) · [Backend API](https://github.com/gaga-studio/finmate-api) · [Dataset](https://github.com/gaga-studio/finmate-data) · [예선 데모](https://github.com/sjh9714/Student_Start_Mode_demo)
 
 - **온보딩 흐름 · 웹앱**: 팀의 97명 설문과 108명 화면 조사를 바탕으로 또래 비교 → 금융 패턴 확인 → 오늘의 미션으로 이어지는 모바일 웹앱 구현
 - **원장 API · 사전 집계**: [백엔드 API](https://github.com/gaga-studio/finmate-api)에서 인증 · 원장 · 미션 API를 구현하고, 2,000명 · 432,000행 원장을 매 요청 세던 또래 비교를 사전 집계(1.67MB)로 바꿔 p50 68.3ms → 3.5ms
@@ -48,6 +50,8 @@
 > 교통약자를 위한 배리어프리 길찾기 · 하나금융그룹 × SK텔레콤 Tech4Good 해커톤 · 7인 · 2026.07 ~ 2026.08
 >
 > **Role** 백엔드 · 프론트엔드 · 외부 API 통합
+>
+> **Repo** [Monorepo (Backend · Frontend)](https://github.com/tech4good-2026/eta)
 
 - **외부 API 어댑터**: Kakao 장소 검색, TMAP 경로, 서울 버스 · 지하철 · 엘리베이터 API를 어댑터로 묶어 지도 화면과 서버를 연결
 - **접근성 병렬 조회 · 격리**: 구간마다 차례로 묻던 접근성 조회를 병렬화하고 중복 정류장 호출을 제거해 외부 호출 60회 → 20회, 지연 · 무응답 API는 시간 제한으로 격리
@@ -59,6 +63,8 @@
 > 집중한 만큼 선명해지는, 함께 공부하는 사진 퍼즐 · 11th NE(O)RDINARY HACKATHON (무박 2일) · 7인 · 2026.11
 >
 > **Role** 웹 프론트엔드 · 카메라 집중 판정 · 서버 연동
+>
+> **Repo** [Frontend (주 담당)](https://github.com/Nerdinary-Hackerton20261121-5Team/Frontend) · [Backend](https://github.com/Nerdinary-Hackerton20261121-5Team/Back_End)
 
 - **기기 내 집중 판정**: MediaPipe로 브라우저에서 얼굴과 자세를 추적해 집중 · 자리비움을 기기에서 판정하고, 영상 대신 상태만 서버로 전송
 - **세션 연동 · 배포 복구**: 방 생성부터 퍼즐 조립 · 결과까지 세션 API를 연결하고, 제출 직전 끊긴 배포를 복구해 운영 서버에서 전체 흐름을 확인
@@ -68,7 +74,9 @@
 ### 4. [MOTIF](https://github.com/hackathon-1114/backend) | 자세 추적 · 규칙 기반 분석 · AI 역할 분리
 > 숨겨진 운동 패턴을 찾는 AI 운동 코칭 · MEDILUX × 잇타 × UMC 하프 해커톤 (1일) · 4인 · 2026.11
 >
-> **Role** 백엔드 · 자세 측정 로직 · 배포
+> **Role** 백엔드 · 프론트엔드(자세 측정 로직) · 배포
+>
+> **Repo** [Backend](https://github.com/hackathon-1114/backend) · [Frontend](https://github.com/hackathon-1114/frontend)
 
 - **분석 API 구성**: 인바디 · 문진 · 카메라 측정을 묶어 확인할 부위와 보완 운동을 제안하는 API를 Spring Boot로 구성
 - **규칙 · AI 역할 분리**: 스쿼트 횟수 · 깊이 · 속도는 규칙으로 계산하고 AI는 수치 설명만 맡도록 분리, 공개 스쿼트 데이터셋 180회 중 180회를 맞게 셈
