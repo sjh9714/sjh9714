@@ -1,7 +1,7 @@
 <h1 align="center">성진혁</h1>
 <h3 align="center">Product Engineer · Backend Developer</h3>
 
-<p align="center"><em>사용자 반응으로 문제를 좁히고, 화면부터 서버까지 직접 만들어 검증합니다.</em></p>
+<p align="center">사용자 반응으로 문제를 좁히고, 화면부터 서버까지 직접 만들어 검증합니다.</p>
 
 <p align="center"><sub>동시성 제어 · 데이터 정합성 · 실시간 전달(WebSocket) · 메시지 큐 · 외부 API 연동</sub></p>
 
@@ -22,8 +22,8 @@
 - **MEDILUX × 잇타 × UMC 하프 해커톤** | MOTIF · 백엔드 · 자세 측정 로직 개발 (2026.11)
 - **하나 청년 금융인재 양성 프로젝트** | AI 교육 · Student Start Mode · FinMate 개발 · 🏆 결선 진출 (2026.04 ~ 2026.08)
 - **Tech4Good 해커톤** | My ETA · 웹 · 백엔드 개발 (2026.07)
-- **[Open Source](https://github.com/search?q=is%3Apr+author%3Asjh9714+is%3Amerged+-user%3Asjh9714+-user%3Ajsk4581+-org%3Agaga-studio+-org%3Atech4good-2026+-org%3Akio-vibe+-org%3Alikelion-cuk-backend-12th+-org%3ATeam-Back-likelion+-org%3AMeotSamPing+-org%3AUMC-CUK-11th+-org%3ANerdinary-Hackerton20261121-5Team+-org%3Ahackathon-1114+-org%3Aneordinary-11th+-repo%3Aawesome-dsh-plugin%2Fawesome-dsh-plugin+-repo%3A0xsline%2Fawesome-deepseek-harness+-repo%3ADominic789654%2Fawesome-deepseek-harness+-repo%3AZhiyuan-Fan%2FAwesome-DeepSeek-Harness-Plugins+-repo%3Aimsai-sh%2Fawesome-deepseek-harness-plugins+-repo%3Abruc3van%2Fawesome-dsh-plugin-pro+-repo%3Abeancookie%2Fawesome-dsh-plugin+-repo%3Ajustlearner010%2Fdsh-plugin-market+-repo%3Akaranb192%2Fawesome-claude-skills+-repo%3Ahashgraph-online%2Fawesome-ai-plugins+-repo%3Adavepoon%2Fbuildwithclaude+-repo%3Aup-for-grabs%2Fup-for-grabs.net+-repo%3AElectricitysheep%2Fdsh-handbook+-repo%3Asandbaseai%2Fdeepseek-harness-handbook+-repo%3Aecogetaway%2Foss-ai-contribution-policy&type=pullrequests)** | 외부 오픈소스 프로젝트에 PR 90+건 머지 (2026.05 ~ )
 - **개인 오픈소스 도구** | dsh-win32 · krea2-wildcards · mergewarden 개발 · 배포 (2026.06 ~ )
+- **[Open Source](https://github.com/search?q=is%3Apr+author%3Asjh9714+is%3Amerged+-user%3Asjh9714+-user%3Ajsk4581+-org%3Agaga-studio+-org%3Atech4good-2026+-org%3Akio-vibe+-org%3Alikelion-cuk-backend-12th+-org%3ATeam-Back-likelion+-org%3AMeotSamPing+-org%3AUMC-CUK-11th+-org%3ANerdinary-Hackerton20261121-5Team+-org%3Ahackathon-1114+-org%3Aneordinary-11th+-repo%3Aawesome-dsh-plugin%2Fawesome-dsh-plugin+-repo%3A0xsline%2Fawesome-deepseek-harness+-repo%3ADominic789654%2Fawesome-deepseek-harness+-repo%3AZhiyuan-Fan%2FAwesome-DeepSeek-Harness-Plugins+-repo%3Aimsai-sh%2Fawesome-deepseek-harness-plugins+-repo%3Abruc3van%2Fawesome-dsh-plugin-pro+-repo%3Abeancookie%2Fawesome-dsh-plugin+-repo%3Ajustlearner010%2Fdsh-plugin-market+-repo%3Akaranb192%2Fawesome-claude-skills+-repo%3Ahashgraph-online%2Fawesome-ai-plugins+-repo%3Adavepoon%2Fbuildwithclaude+-repo%3Aup-for-grabs%2Fup-for-grabs.net+-repo%3AElectricitysheep%2Fdsh-handbook+-repo%3Asandbaseai%2Fdeepseek-harness-handbook+-repo%3Aecogetaway%2Foss-ai-contribution-policy&type=pullrequests)** | 외부 오픈소스 프로젝트에 PR 90+건 머지 (2026.05 ~ )
 - **멋쟁이사자처럼 대학 12기** | [Memory of Year](https://github.com/sjh9714/memory_of_year) · 백엔드 개발 (2024.03 ~ 2024.12)
 - **GGUM 해커톤** | [BorrowMe](https://github.com/sjh9714/borrow_me) · 백엔드 개발 (2024.10)
 
@@ -36,7 +36,7 @@
 >
 > 🏆 하나금융그룹 × 금융감독원 청년 금융인재 **결선 진출**
 >
-> **Role** 화면 설계 · 웹앱 · 백엔드 API 단독
+> **Role** 화면 설계 · 웹앱 · 백엔드 API
 >
 > **Repo** [Web App](https://github.com/gaga-studio/finmate-app) · [Backend API](https://github.com/gaga-studio/finmate-api) · [Dataset](https://github.com/gaga-studio/finmate-data) · [예선 데모](https://github.com/sjh9714/Student_Start_Mode_demo)
 
